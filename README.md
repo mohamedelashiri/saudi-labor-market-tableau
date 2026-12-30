@@ -23,7 +23,7 @@
 Source nulls kept as gaps, nested totals flagged to avoid double counting, yearly averages for regional comparison.
 
 ## Dashboard
-![](Saudi Labor Market-1.jpg)
-![](Saudi Labor Market-2.jpg)
-![](Saudi Labor Market-3.jpg)
-![](Saudi Labor Market-4.jpg)
+![](Saudi%20Labor%20Market-1.jpg)
+![](Saudi%20Labor%20Market-2.jpg)
+![](Saudi%20Labor%20Market-3.jpg)
+![](Saudi%20Labor%20Market-4.jpg)
